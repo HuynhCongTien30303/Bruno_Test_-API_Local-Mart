@@ -1,0 +1,28 @@
+info:
+  name: Update ProductType
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/v1/product-types
+  body:
+    type: json
+    data: "{\r
+
+      \    \"id\": 2,\r
+
+      \    \"name\": \"Test 3\",\r
+
+      \    \"categoryId\": 1\r
+
+      }"
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,27 @@
+info:
+  name: Register
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/auth/register
+  body:
+    type: json
+    data: "{\r
+
+      \    \"email\":\"Tienhuynh30303@gmail.com\",\r
+
+      \    \"password\":\"123456\",\r
+
+      \    \"username\":\"Huynh Cong Tien\",\r
+
+      \    \"phone\":\"0966026561\"\r
+
+      }"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

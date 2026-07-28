@@ -1,0 +1,48 @@
+info:
+  name: Create Product
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/products
+  body:
+    type: json
+    data: "{\r
+
+      \  \"barcode\": \"8934567890124\",\r
+
+      \  \"capitalPriceManual\": 15000,\r
+
+      \  \"thumbnail\": \"https://example.com/products/product-thumbnail.jpg\",\r
+
+      \  \"name\": \"Sữa tươi Vinamilk 2L\",\r
+
+      \  \"quantity\": 100,\r
+
+      \  \"salePrice\": 25000,\r
+
+      \  \"active\": true,\r
+
+      \  \"productImages\": [\r
+
+      \    \"https://example.com/products/\",\r
+
+      \    \"https://example.com/products/product-image-2.jpg\",\r
+
+      \    \"https://example.com/products/product-image-3.jpg\"\r
+
+      \  ],\r
+
+      \  \"productTypeId\": 1\r
+
+      }"
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,46 @@
+info:
+  name: Update Product
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/v1/products
+  body:
+    type: json
+    data: "{\r
+
+      \  \"id\": 1,\r
+
+      \  \"barcode\": \"8934567890124\",\r
+
+      \  \"capitalPriceManual\": 16000,\r
+
+      \  \"thumbnail\": \"https://example.com/products/product-thumbnail-updated.jpg\",\r
+
+      \  \"name\": \"Sữa tươi Vinamilk 2L (Updated)\",\r
+
+      \  \"quantity\": 150,\r
+
+      \  \"salePrice\": 26000,\r
+
+      \  \"active\": true,\r
+
+      \  \"productImages\": [\r
+
+      \    \"https://example.com/products/product-image-1.jpg\"\r
+
+      \  ],\r
+
+      \  \"productTypeId\": 1\r
+
+      }"
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,28 @@
+info:
+  name: Create Customer
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{BASE_URL}}/api/v1/customers"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Nguyễn Văn minh",
+        "email": "nguyenvanafan@example.com",
+        "phone": "0912356738",
+        "address": "123 Lê Lợi, Quận 1, TP. Hồ Chí Minh",
+        "birthday": "2000-09-10",
+        "gender": "Male"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

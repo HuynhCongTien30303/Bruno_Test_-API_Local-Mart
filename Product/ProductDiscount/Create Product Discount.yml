@@ -1,0 +1,30 @@
+info:
+  name: Create Product Discount
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{BASE_URL}}/api/v1/product-discounts"
+  body:
+    type: json
+    data: |-
+      {
+        "description": "Giảm trực tiếp 50000 VNĐ",
+        "discountType": "VALUE",
+        "discountValue": 50000,
+        "startAt": "2026-07-16T00:00:00",
+        "endAt": "2026-08-16T23:59:59",
+        "qtyLimit": 50,
+        "priority": 5,
+        "active": true
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

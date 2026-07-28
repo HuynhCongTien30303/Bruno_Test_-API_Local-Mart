@@ -1,0 +1,26 @@
+info:
+  name: Create ProductType
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/product-types
+  body:
+    type: json
+    data: "{\r
+
+      \    \"name\": \"Test 2\",\r
+
+      \    \"categoryId\": 1\r
+
+      }"
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

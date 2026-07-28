@@ -1,0 +1,33 @@
+info:
+  name: Create Promotion
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/promotions
+  body:
+    type: json
+    data: |-
+      {
+        "code": "GIAM10K",
+        "name": "Khuyến mãi 10k",
+        "promotionType": "VALUE",
+        "promotionValue": 10000.00,
+        "isMaxPromotionValue": false,
+        "maxPromotionValue": 10000.00,
+        "orderMinValue": 50000.00,
+        "startDate": "2026-06-15T10:00:00Z",
+        "endDate": "2026-08-15T10:00:00Z",
+        "qtyLimit": 100,
+        "isOncePerCustomer": true,
+        "isCumulative": true,
+        "note": "Mã giảm giá cho đơn hàng trên 50k",
+        "active": true
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

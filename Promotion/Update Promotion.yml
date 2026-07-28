@@ -1,0 +1,34 @@
+info:
+  name: Update Promotion
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/v1/promotions
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "code": "GIAM20K",
+        "name": "Khuyến mãi 20k",
+        "promotionType": "VALUE",
+        "promotionValue": 20000.00,
+        "isMaxPromotionValue": false,
+        "maxPromotionValue": 20000.00,
+        "orderMinValue": 100000.00,
+        "startDate": "2026-06-15T10:00:00Z",
+        "endDate": "2026-08-15T10:00:00Z",
+        "qtyLimit": 200,
+        "isOncePerCustomer": true,
+        "isCumulative": false,
+        "note": "Mã giảm giá cho đơn hàng trên 100k",
+        "active": true
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: Get All Order (Pagination)
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/api/v1/orders
+  body:
+    type: text
+    data: "{\r
+
+      \    \"email\" : \"admin@gmail.com\",\r
+
+      \    \"password\" : \"123456\"\r
+
+      }"
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

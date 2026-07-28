@@ -1,0 +1,28 @@
+info:
+  name: Update Customer
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{BASE_URL}}/api/v1/employees/3"
+  body:
+    type: json
+    data: |-
+      {
+        "fullName": "Phạm Thu Hải",
+        "email": "phamthuha@outlook.com",
+        "address": "15 Trần Phú, Hải Phòng",
+        "phone": "0378123456",
+        "hireDate": "2022-12-20",
+        "salary": 22000000
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

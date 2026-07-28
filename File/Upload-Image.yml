@@ -1,0 +1,27 @@
+info:
+  name: Upload-Image
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/files/upload-image
+  body:
+    type: multipart-form
+    data:
+      - name: file
+        type: file
+        value:
+          - /D:/Clip_TotNghiep/Avatar.png
+      - name: storageType
+        type: text
+        value: avatar
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

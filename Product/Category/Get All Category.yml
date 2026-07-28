@@ -1,0 +1,46 @@
+info:
+  name: Get All Category
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/api/v1/categories
+  body:
+    type: text
+    data: "{\r
+
+      \  \"barcode\": \"8934567890123\",\r
+
+      \  \"capitalPriceManual\": 15000,\r
+
+      \  \"thumbnail\": \"https://example.com/products/product-thumbnail.jpg\",\r
+
+      \  \"name\": \"Sữa tươi Vinamilk 1L\",\r
+
+      \  \"salePrice\": 25000,\r
+
+      \  \"active\": true,\r
+
+      \  \"productImages\": [\r
+
+      \    \"https://example.com/products/product-image-1.jpg\",\r
+
+      \    \"https://example.com/products/product-image-2.jpg\",\r
+
+      \    \"https://example.com/products/product-image-3.jpg\"\r
+
+      \  ],\r
+
+      \  \"productTypeId\": 1\r
+
+      }"
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

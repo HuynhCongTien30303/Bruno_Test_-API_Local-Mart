@@ -1,0 +1,56 @@
+info:
+  name: Return Order
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/orders/1/return
+  body:
+    type: json
+    data: "{\r
+
+      \    \"paymentMethod\": \"Tiền mặt\",\r
+
+      \    \"customerId\": 1,\r
+
+      \    \"promotionId\": null,\r
+
+      \    \"orderType\": \"SALE\",\r
+
+      \    \"orderStatus\":\"WAIT_CONFIRM\",\r
+
+      \    \"note\":\"Shop gói hàng chắc chắn giúp mình nha\",\r
+
+      \    \"paymentStatus\": \"UNPAID\",\r
+
+      \    \"orderItems\":[\r
+
+      \        {\r
+
+      \            \"productId\": 1,\r
+
+      \            \"quantity\": 1\r
+
+      \        },\r
+
+      \        {\r
+
+      \            \"productId\": 3,\r
+
+      \            \"quantity\": 1\r
+
+      \        }\r
+
+      \    ]\r
+
+      }   "
+  auth:
+    type: bearer
+    token: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
