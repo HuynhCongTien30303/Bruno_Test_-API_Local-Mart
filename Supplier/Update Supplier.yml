@@ -1,0 +1,27 @@
+info:
+  name: Update Supplier
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{BASE_URL}}/api/v1/customers/2"
+  body:
+    type: json
+    data: |-
+      {
+        "id":2,
+        "name": "Công ty TNHH Thép Tây Nam",
+        "address": "123 Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh",
+        "phone": "0909123451",
+        "email": "contact@theptaynam.vn"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

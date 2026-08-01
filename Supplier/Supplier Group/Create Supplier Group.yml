@@ -1,0 +1,26 @@
+info:
+  name: Create Supplier Group
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{BASE_URL}}/api/v1/supplier-groups"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Nhà cung cấp nước ngọt",
+        "description": "Các nhà cung cấp về đồ ăn nhanh, bánh kẹo",
+        "active": true,
+        "supplierIds": [2]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

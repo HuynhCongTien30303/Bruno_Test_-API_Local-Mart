@@ -1,0 +1,26 @@
+info:
+  name: Create Supplier
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{BASE_URL}}/api/v1/suppliers"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Công ty TNHH Thép Tây Nam",
+        "address": "123 Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh",
+        "phone": "0909123450",
+        "email": "contacts@theptaynam.vn"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
