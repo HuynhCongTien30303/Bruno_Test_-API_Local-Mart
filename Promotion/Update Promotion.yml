@@ -1,7 +1,7 @@
 info:
   name: Update Promotion
   type: http
-  seq: 2
+  seq: 6
 
 http:
   method: PUT
@@ -10,22 +10,23 @@ http:
     type: json
     data: |-
       {
-        "id": 1,
-        "code": "GIAM20K",
-        "name": "Khuyến mãi 20k",
-        "promotionType": "VALUE",
-        "promotionValue": 20000.00,
-        "isMaxPromotionValue": false,
-        "maxPromotionValue": 20000.00,
-        "orderMinValue": 100000.00,
-        "startDate": "2026-06-15T10:00:00Z",
-        "endDate": "2026-08-15T10:00:00Z",
-        "qtyLimit": 200,
-        "isOncePerCustomer": true,
-        "isCumulative": false,
-        "note": "Mã giảm giá cho đơn hàng trên 100k",
-        "active": true
+        "id": 5,
+        "code": "PROMO10",
+        "name": "Khuyến mãi giảm 10%",
+        "promotionType": "percent",
+        "promotionValue": 10,
+        "maxPromotionValue": 100000,
+        "orderMinValue": 500000,
+        "startDate": "2026-08-05T00:00:00Z",
+        "endDate": "2026-08-31T23:59:59Z",
+        "qtyLimit": 100,
+        "stackable": false,
+        "note": "Áp dụng cho đơn hàng từ 500.000 VNĐ",
+        "active": false
       }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
 
 settings:
   encodeUrl: true

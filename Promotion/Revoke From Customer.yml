@@ -1,0 +1,24 @@
+info:
+  name: Revoke From Customer
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/promotions/5/revoke
+  body:
+    type: json
+    data: |-
+      {
+        "customerId": 1,
+        "quantity": 6
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,11 +1,14 @@
 info:
   name: Get Promotion by ID
   type: http
-  seq: 3
+  seq: 2
 
 http:
   method: GET
-  url: http://localhost:8080/api/v1/promotions/1
+  url: http://localhost:8080/api/v1/promotions/5
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
 
 settings:
   encodeUrl: true

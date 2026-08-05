@@ -1,30 +1,41 @@
 info:
   name: Create Promotion
   type: http
-  seq: 1
+  seq: 5
 
 http:
   method: POST
-  url: http://localhost:8080/api/v1/promotions
+  url: http://localhost:8080/api/v1/promotions?assignToAllCustomers=true
+  params:
+    - name: assignToAllCustomers
+      value: "true"
+      type: query
   body:
     type: json
     data: |-
       {
-        "code": "GIAM10K",
-        "name": "Khuyến mãi 10k",
-        "promotionType": "VALUE",
-        "promotionValue": 10000.00,
-        "isMaxPromotionValue": false,
-        "maxPromotionValue": 10000.00,
-        "orderMinValue": 50000.00,
-        "startDate": "2026-06-15T10:00:00Z",
-        "endDate": "2026-08-15T10:00:00Z",
-        "qtyLimit": 100,
-        "isOncePerCustomer": true,
-        "isCumulative": true,
-        "note": "Mã giảm giá cho đơn hàng trên 50k",
-        "active": true
+        "id": 0,
+        "code": "SAVE100K",
+        "name": "Giảm trực tiếp 100.000 VNĐ",
+        "promotionType": "value",
+        "promotionValue": 100000,
+        "maxPromotionValue": 100000,
+        "orderMinValue": 800000,
+        "startDate": "2026-09-01T00:00:00Z",
+        "endDate": "2026-09-30T23:59:59Z",
+        "qtyLimit": 50,
+        "stackable": true,
+        "note": "Áp dụng mỗi khách hàng một lần",
+        "active": true,
+        "customerIds": {
+          "6": 1,
+          "7": 2,
+          "8": 1
+        }
       }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
 
 settings:
   encodeUrl: true
